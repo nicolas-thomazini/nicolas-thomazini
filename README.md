@@ -38,9 +38,9 @@
 
 ## ⏱️ Coding Time & Programming Languages
 
-[![WakaTime Stats](https://github-readme-stats.vercel.app/api/wakatime?username=nicolasthomazini&layout=compact&theme=chartreuse-dark&show_icons=true&cache_seconds=30)](https://wakatime.com/@nicolasthomazini)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nicolas-thomazini&theme=chartreuse-dark&show_icons=true&cache_seconds=1800)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nicolas-thomazini&hide=TeX&layout=compact&theme=chartreuse-dark&locale=pt-br&cache_seconds=1800)
+[![WakaTime Stats](https://wakatime.com/badge/user/d8845ce7-ba5b-4b13-a6f2-0dea12a140a8.svg)](https://wakatime.com/@nicolasthomazini)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nicolas-thomazini&theme=gruvbox)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nicolas-thomazini&theme=gruvbox)
 
 ---
 
