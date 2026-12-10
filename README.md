@@ -36,11 +36,18 @@
 
 ---
 
-## ⏱️ Coding Time & Programming Languages
+<h2 align="center">📊 GitHub & Coding Stats</h2>
 
-[![WakaTime Stats](https://wakatime.com/badge/user/d8845ce7-ba5b-4b13-a6f2-0dea12a140a8.svg)](https://wakatime.com/@nicolasthomazini)
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nicolas-thomazini&theme=gruvbox)
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nicolas-thomazini&theme=gruvbox)
+<p align="center">
+  <a href="https://wakatime.com/@nicolasthomazini">
+    <img src="https://wakatime.com/badge/user/d8845ce7-ba5b-4b13-a6f2-0dea12a140a8.svg?style=for-the-badge" alt="WakaTime coding time" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nicolas-thomazini&theme=github_dark" width="270" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nicolas-thomazini&theme=github_dark" width="270" alt="Top languages by repository" />
+</p>
 
 ---
 
